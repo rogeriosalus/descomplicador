@@ -1,0 +1,6 @@
+{
+  "name": "O Descomplicador de Tarefas",
+  "description": "Ferramenta de foco gamificada com divisão em 3 passos, timer Pomodoro de 15 minutos e pausas ativas dinâmicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
